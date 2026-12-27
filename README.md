@@ -1,10 +1,10 @@
 # Stock Price Forecasting
 
 ## Intern Details
-- Name: MUHAMMED ADHIL A
-- Intern ID: CIS728
+- Name: LOKESHWARAN V 
+- Intern ID: CIS810
 - Company: CODTECH
-- Internship Domain: Data Science and Machine Learning
+- Internship Domain: Artificial Intelligence 
 
 ## Project Overview
 This project uses machine learning to predict TCS stock
